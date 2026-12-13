@@ -1,0 +1,9 @@
+{
+  "name": "gddb-vram",
+  "description": "GPU VRAM texture budget (BC1-BC7/ASTC), sprite sheet UV atlas, and Steam revenue calculator for D game development (GameDevDB)",
+  "authors": ["GameDevDB <oss@gamedevdb.com>"],
+  "homepage": "https://gamedevdb.com/free-tools/vram-texture-budget-calculator",
+  "license": "MIT",
+  "copyright": "Copyright © 2026 GameDevDB",
+  "targetType": "library"
+}
